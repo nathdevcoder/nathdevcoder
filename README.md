@@ -1,7 +1,7 @@
  
  
  <p align="center">
-  <img src="https://nathanielmorales123.vercel.app/_next/image?url=%2F_next%2Fstatic%2Fmedia%2Fnathlogo.7a4d3b99.png&w=256&q=75" />
+  
 </p>
 
 
@@ -13,10 +13,7 @@
 ### Also, a Shopify Theme Developer
 <hr>
 
-- 🔭 I’m currently working on APPIgators LLC.
-- 🌱 I’m currently learning BlockChain and Smart contract development 
-- 📫 How to reach me: nathaniel.1stacc@gmail.com 
-- ⚡ Fun fact: I love Programming
+- 📫 How to reach me: nathaniel.devcontact@gmail.com 
 
 <hr>
 <div align="center"> 
@@ -45,4 +42,4 @@
 <hr> 
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nathdevcoder&layout=compact&theme=vision-friendly-dark">
 <br>
-<a href="https://nathanielmorales.vercel.app/">nathaniel Morales</a>
+<a>nathaniel Morales</a>
